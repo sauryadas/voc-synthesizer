@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "voc-synthesizer"
+version = "0.1.0"
+description = "Synthesize customer feedback into ranked, evidence-backed PM reports using local embeddings + Claude"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=0.40.0",
+    "sentence-transformers>=3.0.0",
+    "scikit-learn>=1.4.0",
+    "numpy>=1.26.0",
+]
+
+[project.scripts]
+voc = "voc.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["voc"]

@@ -1,0 +1,31 @@
+text,source,severity,customer_id,date
+"The dashboard takes forever to load when I have more than 50 projects. I usually give up and refresh.",support,high,c001,2026-04-12
+"Can't filter the project list by team. We have 200+ projects and finding ours is painful.",support,medium,c002,2026-04-13
+"Export to PDF is broken when the report has charts - they just show as empty boxes.",support,critical,c003,2026-04-14
+"Why can't I bulk-archive projects? I have to click each one individually.",nps,medium,c004,2026-04-15
+"Slow. So slow. The project list page is unusably slow with our data volume.",nps,high,c005,2026-04-16
+"PDF export silently drops embedded images. We had to manually re-add them after sending to a client.",support,critical,c006,2026-04-17
+"Filtering would save my team hours per week. We have hundreds of projects across teams.",sales_call,high,c007,2026-04-18
+"Loading time on the main page is unacceptable - over 30 seconds with our project count.",support,high,c008,2026-04-19
+"SAML SSO setup docs are wrong - the callback URL format in the guide doesn't match what the app expects.",support,critical,c009,2026-04-20
+"We almost didn't roll out to the team because SSO was so painful to configure.",sales_call,high,c010,2026-04-21
+"PDF reports come out missing all the chart data. Critical for our exec readouts.",support,critical,c011,2026-04-22
+"Need a way to organize projects into folders or tags. Flat list is unworkable at scale.",nps,medium,c012,2026-04-23
+"SSO docs reference an old version of the admin panel. Took us 3 hours to figure out.",support,high,c013,2026-04-24
+"Mobile view is missing most features. Can't approve anything from my phone.",nps,medium,c014,2026-04-25
+"Bulk operations don't exist. Selecting and acting on multiple projects at once is a basic need.",support,medium,c015,2026-04-26
+"Search across projects is case-sensitive and doesn't match partial words. Frustrating.",support,medium,c016,2026-04-27
+"Dashboard performance is fine for small teams but falls apart at 100+ projects.",nps,high,c017,2026-04-28
+"Mobile app is essentially read-only. I can't take any actions on the go.",nps,medium,c018,2026-04-29
+"SSO integration broke after the last update. Had to re-add the IdP config from scratch.",support,critical,c019,2026-04-30
+"Please add tagging and folders for projects. We're drowning in the flat list view.",nps,medium,c020,2026-05-01
+"Searching for a project by partial name doesn't work - had to know the exact title.",support,low,c021,2026-05-02
+"Mobile experience needs work. I want to approve requests from my phone but can't.",nps,medium,c022,2026-05-03
+"Project page took 45 seconds to load this morning. Killed productivity.",support,high,c023,2026-05-04
+"The new chart export to PDF is great - finally works correctly!",nps,low,c024,2026-05-05
+"Saved filters would be huge. I run the same project filter 20 times a day.",nps,low,c025,2026-05-06
+"Cannot do bulk status changes - very tedious for end-of-quarter cleanup.",support,medium,c026,2026-05-07
+"PDF export of dashboards loses all interactive elements which is expected, but it also loses static charts which is a bug.",support,high,c027,2026-05-08
+"Login via Okta SSO failed silently three times before I realized it was a config issue on our side. Better error messages would help.",support,medium,c028,2026-05-09
+"Slowness on project list. We have 300 projects and the page chokes.",support,high,c029,2026-05-10
+"Would love saved searches and filters that persist across sessions.",nps,low,c030,2026-05-11
